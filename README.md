@@ -71,14 +71,19 @@ _`2.` This catalog makes the whole chain visible: an AI skill reads each project
 <tr>
 <td width="50%" align="center">
 
-_`3.` A draft dashboard computes every indicator over the latest run before it reaches production. An AI analyst ranks each client's priorities, colors the numbers by threshold, asks for feedback where it is unsure and sends every fix back to the catalog._
+_`3.` A draft dashboard computes every indicator before it reaches production; an AI analyst ranks priorities, asks for feedback and sends fixes back to the catalog._
 
 </td>
 <td width="50%" align="center">
 
 _`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **the automations** and an **Audit layer**. **Living documentation, written by AI, auditable down to the code.**_
 
-_[Explore this catalog ->](https://github.com/jkienen/Catalog-DataLake_v1)_
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+**[Explore this catalog ->](https://github.com/jkienen/Catalog-DataLake_v1)**
 
 </td>
 </tr>
