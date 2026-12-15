@@ -96,38 +96,10 @@ _`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **automations** an
 </div>
 
 <table width="100%">
-  <tr>
-  <td align="center">
-
-  **[Explore the repository →](https://github.com/jkienen/Catalog-DataLake_v1)**
-
-  </td>
-  </tr>
-</table>
-
-<table width="100%">
 <tr>
-<td>
-<p align="center">
-
-**[Explore the repository →](https://github.com/jkienen/Catalog-DataLake_v1)**
-
-</p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="100%" align="center">
-
-<div align="center">
-
-**[Explore the repository →](https://github.com/jkienen/Catalog-DataLake_v1)**
-
-</div>
-
-</td>
+<th align="center">
+<a href="https://github.com/jkienen/Catalog-DataLake_v1"><b>Explore the repository →</b></a>
+</th>
 </tr>
 </table>
 
