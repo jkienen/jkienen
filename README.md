@@ -82,7 +82,9 @@ _`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **automations** an
 </tr>
 </table>
 
-<table width="100%">
+<div align="center">
+<table>
+<tr></tr>
 <tr>
 <td align="center">
 
@@ -91,6 +93,7 @@ _`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **automations** an
 </td>
 </tr>
 </table>
+</div>
 
 -------------------------
 
