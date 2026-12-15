@@ -80,16 +80,11 @@ _`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **automations** an
 
 </td>
 </tr>
-<tr>
-<td colspan="2" align="center">
-<img width="1" height="2" alt="">
-
-**[Explore the repository →](https://github.com/jkienen/Catalog-DataLake_v1)**
-
-<img width="1" height="2" alt="">
-</td>
-</tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/jkienen/Catalog-DataLake_v1"><img src="https://img.shields.io/badge/-Explore%20the%20repository%20%E2%86%92-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Explore the repository"></a>
+</p>
 
 -------------------------
 
