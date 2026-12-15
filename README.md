@@ -32,7 +32,7 @@ _I design architectures and automation pipelines that eliminate manual work and 
 
 <div align="center">
 
-**Featured Project: `Data Lake Catalog`**
+**Featured Project: `Data Lake Catalog & Dashboard`**
 
 </div>
 
@@ -71,18 +71,22 @@ _`2.` This catalog makes the whole chain visible: an AI skill reads each project
 <tr>
 <td width="50%" align="center">
 
-_`3.` Before an indicator reaches production, a draft dashboard computes it over the latest run. An AI analyst ranks each client's priorities, asks for feedback where it is unsure and sends the fixes back to the catalog._
+_`3.` A draft dashboard computes every indicator before it reaches production; an AI analyst ranks priorities, asks for feedback and sends fixes back to the catalog._
 
 </td>
 <td width="50%" align="center">
 
 _`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **the automations** and an **Audit layer**. **Living documentation, written by AI, auditable down to the code.**_
 
-_[Explore this catalog ->](https://github.com/jkienen/Catalog-DataLake_v1)_
-
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+_[Explore this catalog ->](https://github.com/jkienen/Catalog-DataLake_v1)_
+
+</div>
 
 -------------------------
 
