@@ -76,15 +76,17 @@ _`3.` A draft dashboard computes every indicator before it reaches production; a
 </td>
 <td width="50%" align="center">
 
-_`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **the automations** and an **Audit layer**. **Living documentation, written by AI, auditable down to the code.**_
+_`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **automations** and an **Audit layer**. **Living documentation, written by AI, auditable to the code.**_
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
+<img width="1" height="8" alt="">
 
-**[Explore this catalog ->](https://github.com/jkienen/Catalog-DataLake_v1)**
+**[Explore the repository →](https://github.com/jkienen/Catalog-DataLake_v1)**
 
+<img width="1" height="8" alt="">
 </td>
 </tr>
 </table>
