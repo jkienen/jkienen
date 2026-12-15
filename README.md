@@ -53,22 +53,30 @@ _`1.` Every automation in production is a decision made on someone's behalf, and
 </td>
 <td width="50%" align="center">
 
-_`2.` This catalog makes the whole chain visible. An AI skill reads each project's code and writes one YAML file per endpoint, rule, audit, indicator and automation._
+_`2.` This catalog makes the whole chain visible: an AI skill reads each project's code and writes one YAML per endpoint, rule, audit, indicator and automation._
 
 </td>
 </tr>
 </table>
 
 <table width="100%">
+<tr><td align="center">
+
+<a href="https://jkienen.github.io/Catalog-DataLake_v1/Dashboard/DataLake-Dashboard.html"><img src="https://raw.githubusercontent.com/jkienen/Catalog-DataLake_v1/main/Dashboard/Files/featured-dashboard.gif"/></a>
+
+</td></tr>
+</table>
+
+<table width="100%">
 <tr>
 <td width="50%" align="center">
 
-_`3.` It ships with **15+ endpoints** across CrowdStrike, Tenable and VCenter, **30+ Gold indicators** to track monthly, **the automations that act on them**, and an **Audit layer** that keeps the evidence the action erased — all reusable as working samples._
+_`3.` Before an indicator reaches production, a draft dashboard computes it over the latest run. An AI analyst ranks each client's priorities, asks for feedback where it is unsure and sends the fixes back to the catalog._
 
 </td>
 <td width="50%" align="center">
 
-_`4.` **Living documentation, written and standardized by AI — every KPI auditable down to the code that produced it, at any moment, with no human upkeep.**_
+_`4.` Ships with **70+ endpoints**, **250+ Gold indicators**, **the automations** and an **Audit layer**. **Living documentation, written by AI, auditable down to the code.**_
 
 _[Explore this catalog ->](https://github.com/jkienen/Catalog-DataLake_v1)_
 
